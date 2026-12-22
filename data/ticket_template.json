@@ -1,0 +1,10 @@
+{
+  "ticket_id": "DRAFT-001",
+  "order_id": "",
+  "customer_name": "",
+  "issue_category": "General enquiry",
+  "customer_message": "",
+  "draft_response": "",
+  "status": "DRAFT \u2014 NOT SENT",
+  "human_approval_required": true
+}

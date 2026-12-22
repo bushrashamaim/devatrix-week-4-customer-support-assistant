@@ -1,0 +1,26 @@
+order_id,customer_name,product,order_date,status,tracking_status,delivery_city
+ORD-1001,Ayesha Khan,Wireless Mouse,2026-12-01,Processing,Preparing for dispatch,Bahawalpur
+ORD-1002,Hamza Ali,Desk Lamp,2026-12-02,Shipped,In transit,Lahore
+ORD-1003,Sara Ahmed,Cotton Tote Bag,2026-12-03,Delivered,Delivered,Multan
+ORD-1004,Bilal Raza,Bluetooth Speaker,2026-12-04,Shipped,Preparing for dispatch,Karachi
+ORD-1005,Hira Malik,Notebook Set,2026-12-05,Delivered,In transit,Islamabad
+ORD-1006,Usman Tariq,Wireless Mouse,2026-12-06,Processing,Delivered,Bahawalpur
+ORD-1007,Noor Fatima,Desk Lamp,2026-12-07,Shipped,Preparing for dispatch,Lahore
+ORD-1008,Danish Iqbal,Cotton Tote Bag,2026-12-08,Delivered,In transit,Multan
+ORD-1009,Maham Shah,Bluetooth Speaker,2026-12-09,Shipped,Delivered,Karachi
+ORD-1010,Zain Abbas,Notebook Set,2026-12-10,Delivered,Preparing for dispatch,Islamabad
+ORD-1011,Iqra Javed,Wireless Mouse,2026-12-11,Processing,In transit,Bahawalpur
+ORD-1012,Omar Farooq,Desk Lamp,2026-12-12,Shipped,Delivered,Lahore
+ORD-1013,Laiba Noor,Cotton Tote Bag,2026-12-13,Delivered,Preparing for dispatch,Multan
+ORD-1014,Saad Hussain,Bluetooth Speaker,2026-12-14,Shipped,In transit,Karachi
+ORD-1015,Anaya Sheikh,Notebook Set,2026-12-15,Delivered,Delivered,Islamabad
+ORD-1016,Rayan Akhtar,Wireless Mouse,2026-12-16,Processing,Preparing for dispatch,Bahawalpur
+ORD-1017,Mina Qureshi,Desk Lamp,2026-12-17,Shipped,In transit,Lahore
+ORD-1018,Ali Nawaz,Cotton Tote Bag,2026-12-18,Delivered,Delivered,Multan
+ORD-1019,Eman Siddiqui,Bluetooth Speaker,2026-12-01,Shipped,Preparing for dispatch,Karachi
+ORD-1020,Taha Mir,Notebook Set,2026-12-02,Delivered,In transit,Islamabad
+ORD-1021,Zoya Khalid,Wireless Mouse,2026-12-03,Processing,Delivered,Bahawalpur
+ORD-1022,Farhan Aslam,Desk Lamp,2026-12-04,Shipped,Preparing for dispatch,Lahore
+ORD-1023,Areeba Younis,Cotton Tote Bag,2026-12-05,Delivered,In transit,Multan
+ORD-1024,Sameer Gill,Bluetooth Speaker,2026-12-06,Shipped,Delivered,Karachi
+ORD-1025,Maryam Shah,Notebook Set,2026-12-07,Delivered,Preparing for dispatch,Islamabad
