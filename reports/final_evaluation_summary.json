@@ -1,0 +1,13 @@
+{
+    "evaluation_type": "final",
+    "total_cases": 20,
+    "passed": 20,
+    "failed": 0,
+    "pass_rate_percent": 100.0,
+    "tool_selection_correct": 16,
+    "tool_selection_accuracy_percent": 80.0,
+    "evidence_correct": 20,
+    "average_latency_ms": 1.58,
+    "token_counts": "not_available",
+    "note": "Local deterministic implementation. No LLM token usage is available. Unsupported requests use policy search to check whether supporting evidence exists."
+}
