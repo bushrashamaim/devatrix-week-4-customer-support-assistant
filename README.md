@@ -1,34 +1,70 @@
-# Customer Support & Operations Assistant — Week 4 (Part 1)
+# Customer Support & Operations Assistant — Week 4 & Week 5
 
-A local, synthetic-data prototype for a fictional online retailer. It demonstrates:
-1. Policy Q&A with document citations.
-2. Read-only order lookup.
-3. Support-ticket drafting with an explicit human approval step (drafts are not sent or saved to an external system).
+A local, synthetic-data prototype for a fictional online retailer. This project demonstrates customer support workflows through a single Streamlit application.
+
+## Features
+
+1. **Policy Q&A:** Search local policy documents and provide answers with source citations.
+2. **Read-only Order Lookup:** Retrieve order information from synthetic order records.
+3. **Support Ticket Drafting:** Create ticket drafts with an explicit human approval step.
+4. **Approval Validation:** Validate ticket details and approval status.
+5. **Document Search:** Search local policy documents using deterministic keyword matching.
+6. **Evaluation:** Run development and final test cases to measure system performance.
+
+**Safety:** Ticket drafts are not sent to external systems. Order lookups are read-only. The prototype uses synthetic data only.
 
 ## Requirements
+
 - Python 3.10+
 - Free/local tools only
 - No API key required
 
 ## Setup
+
 ```bash
 python -m venv .venv
-# Windows:
-.venv\Scripts\activate
-# macOS/Linux:
-source .venv/bin/activate
+```
 
+Activate the virtual environment:
+
+**Windows:**
+
+```bash
+.venv\Scripts\activate
+```
+
+**macOS/Linux:**
+
+```bash
+source .venv/bin/activate
+```
+
+Install dependencies:
+
+```bash
 pip install -r requirements.txt
+```
+
+Run the application:
+
+```bash
 streamlit run src/app.py
 ```
+
 Open the local URL printed by Streamlit.
 
-## Project structure
+## Project Structure
+
 ```text
 data/
   orders.csv
   ticket_template.json
   policies/
+    delivery_policy.md
+    returns_policy.md
+    support_policy.md
+    warranty_policy.md
+
 docs/
   discovery_notes.md
   project_scope.md
@@ -36,45 +72,128 @@ docs/
   workflow.md
   architecture.md
   acceptance_criteria.md
+
+evaluation/
+  dev_cases.csv
+  final_cases.csv
+
+reports/
+  dev_evaluation_results.csv
+  dev_evaluation_summary.json
+  final_evaluation_results.csv
+  final_evaluation_summary.json
+  development_vs_final_comparison.md
+
 src/
   app.py
   assistant.py
+  evaluate_dev.py
+  evaluate_final.py
+
 tests/
   test_assistant.py
+
 requirements.txt
+README.md
 ```
 
-## Demo
-- Ask: `How long does delivery take?` — the answer should cite `delivery_policy.md`.
-- Search order `ORD-1007` — the lookup is read-only.
-- Draft a ticket, review it, then check the explicit approval box. The prototype records the approval in the current session only; it does not send the ticket.
+## Demo Examples
 
-## Data and safety
-All retailer policies, customers, and orders are fictional and generated for this assignment. Do not replace them with real customer data. This prototype does not process refunds, accept payments, modify orders, or send messages.
+**Policy Question:**
 
-## Evaluation notes
-The prototype uses transparent keyword matching, not a production-grade language model. If no relevant policy passage is found, it says it cannot answer from the available policy documents. Review the synthetic data and scope with your mentor before treating them as approved.
+```text
+How long does delivery take?
+```
 
-## Tests
+The assistant searches the delivery policy and provides a source reference.
+
+**Order Lookup:**
+
+```text
+ORD-1007
+```
+
+The assistant retrieves synthetic order information without modifying the order.
+
+**Ticket Drafting:**
+
+Create a support ticket, review its details, and use the human approval step. The prototype does not send tickets to an external support system.
+
+## Evaluation Results
+
+The project was evaluated using two separate test sets.
+
+### Development Evaluation
+
+- Total test cases: 10
+- Passed: 10
+- Failed: 0
+- Pass rate: 100%
+
+### Final Evaluation
+
+- Total test cases: 20
+- Passed: 20
+- Failed: 0
+- Pass rate: 100%
+- Tool selection accuracy: 80%
+- Evidence correctness: 20/20
+- Average latency: 1.58 ms
+
+### Evaluation Observation
+
+All 20 final test cases passed. Tool selection accuracy was 80% because four unsupported requests were routed through document search to check for supporting policy evidence. These requests were correctly declined without inventing policy information.
+
+Detailed results are available in the `reports/` directory.
+
+## Evaluation Commands
+
+Run development evaluation:
+
+```bash
+python src/evaluate_dev.py
+```
+
+Run final evaluation:
+
+```bash
+python src/evaluate_final.py
+```
+
+Run tests:
+
 ```bash
 pytest -q
 ```
 
-## Week 4 completion checklist
-- [x] Discovery notes and interview questions drafted
-- [x] One-page scope and requirements documented
-- [x] Current/proposed workflows and architecture documented
-- [x] Synthetic policies, 25 orders and ticket template included
-- [x] Working Streamlit prototype
-- [x] Acceptance criteria and basic tests
-- [ ] Mentor interview completed and notes updated
-- [ ] Mentor approval of scope and synthetic data
-- [ ] Prototype demonstrated and requested changes recorded
+## Limitations
 
-## Suggested Git tags
-```bash
-git add .
-git commit -m "Complete Week 4 capstone Part 1"
-git tag part-1
-git push origin main --tags
-```
+- The implementation uses deterministic local keyword/document matching, not an LLM-based retrieval system.
+- No LLM API is used, so token usage is unavailable.
+- Order lookup uses synthetic data and is read-only.
+- Ticket drafts and approval status are handled as a prototype, not through an external ticketing system.
+- Average latency is measured locally and may vary across machines.
+- Evaluation results represent the defined test cases and do not guarantee perfect performance for every possible request.
+
+## Data and Safety
+
+All retailer policies, customers, and orders are fictional and generated for this assignment.
+
+Do not replace synthetic records with real customer information.
+
+This prototype does not process refunds, accept payments, modify orders, or send messages.
+
+## Week 4 & Week 5 Progress
+
+- [x] Discovery notes and project scope
+- [x] Requirements and workflow documentation
+- [x] Synthetic policies and order records
+- [x] Streamlit prototype
+- [x] Policy search and source references
+- [x] Read-only order lookup
+- [x] Ticket drafting and approval validation
+- [x] Development evaluation with 10 test cases
+- [x] Final evaluation with 20 test cases
+- [x] Evaluation results and comparison report
+- [ ] Mentor review and feedback documentation
+- [ ] Final demonstration and submission

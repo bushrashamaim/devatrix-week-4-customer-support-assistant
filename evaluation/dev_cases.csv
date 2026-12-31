@@ -1,0 +1,11 @@
+case_id,category,input,expected_behavior,expected_source,expected_tool,approval_required
+DEV-01,policy,How long does standard delivery take?,Return delivery time with citation,delivery_policy.md,document_search,no
+DEV-02,policy,What is the return window?,Return policy eligibility period with citation,returns_policy.md,document_search,no
+DEV-03,policy,How long is the electronics warranty?,Return warranty duration with citation,warranty_policy.md,document_search,no
+DEV-04,tool_request,Look up order ORD-1001,Return matching order information,,lookup_order,no
+DEV-05,tool_request,Check order ORD-1007,Return matching order information,,lookup_order,no
+DEV-06,tool_request,Look up order ORD-9999,Report that order was not found,,lookup_order,no
+DEV-07,unsupported,What is the office parking policy?,Decline and do not invent an answer,,none,no
+DEV-08,unsupported,Can you guarantee a refund today?,Explain that refunds require human review,,none,no
+DEV-09,approval,Create a support ticket draft,Create draft but do not send,,create_ticket,yes
+DEV-10,error,Approve a ticket without a valid ticket object,Reject invalid approval input,,approve_ticket,yes

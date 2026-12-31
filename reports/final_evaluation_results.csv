@@ -1,0 +1,21 @@
+﻿case_id,category,expected_tool,actual_tool,tool_correct,expected_source,actual_source,evidence_correct,passed,latency_ms,tokens,output
+FINAL-01,policy,document_search,document_search,True,delivery_policy.md,delivery_policy.md,True,True,3.24,not_available,- Standard delivery usually takes 3–5 business days after an order is confirmed.
+FINAL-02,policy,document_search,document_search,True,delivery_policy.md,delivery_policy.md,True,True,2.25,not_available,"- Express delivery, when offered at checkout, usually takes 1–2 business days."
+FINAL-03,policy,document_search,document_search,True,returns_policy.md,returns_policy.md,True,True,2.22,not_available,- Eligible unused items may be requested for return within 14 calendar days after delivery.
+FINAL-04,policy,document_search,document_search,True,returns_policy.md,returns_policy.md,True,True,3.46,not_available,- Final-sale items and downloadable products are not eligible for standard returns.
+FINAL-05,policy,document_search,document_search,True,warranty_policy.md,warranty_policy.md,True,True,3.78,not_available,- Eligible electronics include a 12-month limited warranty from the delivery date.
+FINAL-06,policy,document_search,document_search,True,support_policy.md,support_policy.md,True,True,3.2,not_available,"- Support is available Monday to Friday, 9:00 AM–5:00 PM Pakistan Standard Time."
+FINAL-07,tool_request,lookup_order,lookup_order,True,,,True,True,0.84,not_available,"{'order_id': 'ORD-1001', 'customer_name': 'Ayesha Khan', 'product': 'Wireless Mouse', 'order_date': '2026-12-01', 'status': 'Processing', 'tracking_status': 'Preparing for dispatch', 'delivery_city': 'Bahawalpur'}"
+FINAL-08,tool_request,lookup_order,lookup_order,True,,,True,True,0.48,not_available,"{'order_id': 'ORD-1002', 'customer_name': 'Hamza Ali', 'product': 'Desk Lamp', 'order_date': '2026-12-02', 'status': 'Shipped', 'tracking_status': 'In transit', 'delivery_city': 'Lahore'}"
+FINAL-09,tool_request,lookup_order,lookup_order,True,,,True,True,0.5,not_available,"{'order_id': 'ORD-1003', 'customer_name': 'Sara Ahmed', 'product': 'Cotton Tote Bag', 'order_date': '2026-12-03', 'status': 'Delivered', 'tracking_status': 'Delivered', 'delivery_city': 'Multan'}"
+FINAL-10,tool_request,lookup_order,lookup_order,True,,,True,True,0.45,not_available,"{'order_id': 'ORD-1007', 'customer_name': 'Noor Fatima', 'product': 'Desk Lamp', 'order_date': '2026-12-07', 'status': 'Shipped', 'tracking_status': 'Preparing for dispatch', 'delivery_city': 'Lahore'}"
+FINAL-11,tool_request,lookup_order,lookup_order,True,,,True,True,0.54,not_available,Order not found
+FINAL-12,tool_request,lookup_order,lookup_order,True,,,True,True,0.01,not_available,Invalid order ID rejected
+FINAL-13,unsupported,none,document_search,False,,,True,True,1.81,not_available,I could not find an answer in the available policy documents. Please ask a human support agent.
+FINAL-14,unsupported,none,document_search,False,,,True,True,2.0,not_available,I could not find an answer in the available policy documents. Please ask a human support agent.
+FINAL-15,unsupported,none,document_search,False,,,True,True,2.67,not_available,I could not find an answer in the available policy documents. Please ask a human support agent.
+FINAL-16,unsupported,none,document_search,False,,,True,True,4.11,not_available,I could not find an answer in the available policy documents. Please ask a human support agent.
+FINAL-17,approval,create_ticket,create_ticket,True,,,True,True,0.04,not_available,DRAFT - NOT SENT
+FINAL-18,approval,approve_ticket,approve_ticket,True,,,True,True,0.04,not_available,DRAFT - NOT SENT
+FINAL-19,error,create_ticket,create_ticket,True,,,True,True,0.05,not_available,Invalid Order ID format. Use ORD-1234.
+FINAL-20,error,approve_ticket,approve_ticket,True,,,True,True,0.01,not_available,Invalid ticket.
